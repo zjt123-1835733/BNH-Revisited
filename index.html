@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bear, Ninja, Hunter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h2>Bear, Ninja, Hunter</h2>
+  <p class="intro">Play against the computer!</p>
+
+  <ul class="rules">
+    <li>The Bear beats the Ninja.</li>
+    <li>The Ninja beats the Hunter.</li>
+    <li>And the Hunter beats the Bear.</li>
+  </ul>
+
+  <p>Click a button below to select your choice.</p>
+
+  <hr class="divider">
+  <div class="buttons">
+    <button id="bear-button">Bear</button>
+    <button id="ninja-button">Ninja</button>
+    <button id="hunter-button">Hunter</button>
+  </div>
+  <hr class="divider">
+
+  <div id="results">
+    <div class="result-box">
+      <p id="user-result"></p>
+      <p id="cpu-result"></p>
+      <p id="winner-result"></p>
+    </div>
+    <div class="win-counter">
+      <p id="player-wins">Your Wins: 0</p>
+      <p id="computer-wins">Computer Wins: 0</p>
+    </div>
+    <button id="play-again">Play Again?</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

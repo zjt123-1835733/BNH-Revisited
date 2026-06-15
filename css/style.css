@@ -1,0 +1,50 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: center;
+  color: #222;
+  margin: 30px;
+}
+
+.rules {
+  display: inline-block;   /* shrinks to content so the block can center */
+  text-align: left;        /* list stays left-justified */
+}
+
+.divider {
+  width: 220px;            /* ~50% wider than the button row — tune to match */
+  margin: 12px auto;
+  border: 0;
+  border-top: 1px solid #999;
+}
+
+.buttons button,
+#play-again {
+  margin: 0 4px;
+  padding: 3px 10px;
+  font-family: inherit;
+}
+
+#results {
+  display: none;           /* hidden until a single game is played */
+}
+
+.result-box {
+  display: inline-block;
+  text-align: left;
+  background-color: #eeeeee;  /* subtle light grey */
+  border: 1px solid #999;     /* thin solid border */
+  padding: 14px 22px;
+  margin: 14px auto;
+  font-size: 1.25em;          /* larger than the rest of the page */
+  font-weight: bold;
+}
+
+.win-counter {
+  display: inline-block;
+  text-align: left;
+  margin: 6px auto;
+}
+
+.win-counter p {
+  margin: 2px 0;
+}
